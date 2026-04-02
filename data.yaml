@@ -1,0 +1,23 @@
+# Traffic Sign Detection — 15 Indian Road Sign Classes
+train: p:/Projects/traffic_sign_project/dataset/images/train
+val:   p:/Projects/traffic_sign_project/dataset/images/val
+test:  p:/Projects/traffic_sign_project/dataset/images/test
+
+nc: 15
+
+names:
+  0: bump_ahead
+  1: gap_in_median
+  2: go_slow
+  3: narrow_bridge
+  4: no_entry
+  5: no_overtaking
+  6: no_right_turn
+  7: no_u_turn
+  8: one_way
+  9: pedestrian_crossing
+  10: petrol_pump_ahead
+  11: roundabout
+  12: side_road_left
+  13: speed_limit
+  14: traffic_light

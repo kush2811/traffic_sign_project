@@ -1,0 +1,14 @@
+torch
+torchvision
+torchaudio
+ultralytics
+opencv-python
+numpy
+matplotlib
+Pillow
+seaborn
+scikit-learn
+split-folders
+albumentations
+pandas
+labelImg

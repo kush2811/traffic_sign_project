@@ -1,0 +1,17 @@
+venv/
+
+output_results/
+
+dataset/
+
+raw_data/
+
+extracted_frames/
+
+yolov8s-world.pt
+
+yolov8s.pt
+
+runs/traffic_signs/weights/best.pt
+
+runs/traffic_signs/weights/last.pt

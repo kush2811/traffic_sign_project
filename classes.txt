@@ -1,0 +1,17 @@
+bump_ahead
+gap_in_median
+go_slow
+narrow_bridge
+no_entry
+no_overtaking
+no_right_turn
+no_u_turn
+one_way
+pedestrian_crossing
+petrol_pump_ahead
+roundabout
+side_road_left
+speed_limit
+traffic_light
+
+# More classes can be added if needed

@@ -1,0 +1,1 @@
+## Structural format of making custom dataset for this project
